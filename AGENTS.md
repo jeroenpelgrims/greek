@@ -15,6 +15,7 @@ When the user wants to practice but hasn't picked an exercise type yet, present 
 7. **Question words** (`/questions`)
 8. **Mixed** — random mix of all types (`/mixed`)
 9. **Quiz** — bulk set of one random category, corrected afterwards (`/quiz`)
+10. **Weak points** — targeted practice based on `mistakes.md` (via `/mixed`)
 
 ## Free-text exercise selection
 
